@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ua.com.finzvitnist/companies",
+  "title": "Finzvitnist: Ukrainian companies",
+  "description": "Financial statements, owners, registers and due diligence of 500,000+ Ukrainian companies.",
+  "version": "1.0.0",
+  "websiteUrl": "https://finzvitnist.com.ua/en/mcp-info",
+  "repository": {
+    "url": "https://github.com/tikhonovd1981/finzvitnist-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finzvitnist.com.ua/mcp"
+    }
+  ]
+}
