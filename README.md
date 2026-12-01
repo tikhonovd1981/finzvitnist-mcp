@@ -8,6 +8,12 @@ Remote [Model Context Protocol](https://modelcontextprotocol.io) server of **[Fi
 - **Docs:** <https://finzvitnist.com.ua/en/mcp-info> (Ukrainian: <https://finzvitnist.com.ua/mcp-info>)
 - **MCP Registry:** `ua.com.finzvitnist/companies`
 
+## Try it on Glama
+
+[![Finzvitnist MCP connector](https://glama.ai/mcp/connectors/ua.com.finzvitnist/companies/badges/score.svg)](https://glama.ai/mcp/connectors/ua.com.finzvitnist/companies)
+
+On the [Glama listing](https://glama.ai/mcp/connectors/ua.com.finzvitnist/companies) you can browse the server's tools, check its quality score and test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your client.
+
 ## Connect
 
 **Claude Code**
