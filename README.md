@@ -11,7 +11,7 @@ Remote [Model Context Protocol](https://modelcontextprotocol.io) server of **[Fi
 ## Try it on Glama
 
 [![Finzvitnist MCP connector](https://glama.ai/mcp/connectors/ua.com.finzvitnist/companies/badges/score.svg)](https://glama.ai/mcp/connectors/ua.com.finzvitnist/companies)
-[![M8ven Trust Index](https://m8ven.ai/badge/mcp/tikhonovd1981/finzvitnist-mcp)](https://m8ven.ai/mcp/tikhonovd1981/finzvitnist-mcp?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tikhonovd1981-finzvitnist-mcp-7a38t7?v=a8ff4761cad8755e95d9025043ee61a9)](https://m8ven.ai/mcp/tikhonovd1981-finzvitnist-mcp-7a38t7?s=readme)
 
 On the [Glama listing](https://glama.ai/mcp/connectors/ua.com.finzvitnist/companies) you can browse the server's tools, check its quality score and test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your client.
 
